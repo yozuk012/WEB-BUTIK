@@ -36,7 +36,7 @@ export default function RootLayout({ children }) {
               <div>
                 <p className="text-sm font-semibold text-ink">Catatan proyek</p>
                 <p className="mt-2 text-sm leading-relaxed text-muted">
-                  Proyek portofolio frontend. Data produk dan nomor WhatsApp adalah data contoh untuk demonstrasi.
+                  Proyek demo portofolio frontend yang akan dikembangkan lebih lanjut di masa mendatang. Data produk dan nomor WhatsApp saat ini masih berupa contoh.
                 </p>
               </div>
             </div>
