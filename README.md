@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+**Ruang Linen** — Katalog butik fashion UMKM yang sedang dalam tahap pengembangan. Website ini dirancang untuk memudahkan UMKM menampilkan produk, mengelola keranjang, dan menerima pesanan via WhatsApp dengan UI yang modern, responsif, dan aksesibel.
 
-## Getting Started
+**Status:** 🚧 Dalam Pengembangan
 
-First, run the development server:
+**Tech Stack:**
+- Next.js (App Router)
+- Tailwind CSS v4
+- React Icons
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**Fitur yang sedang dibangun:**
+- Katalog produk dengan filter kategori
+- Halaman detail produk (galeri, panduan ukuran, pilihan warna)
+- Keranjang belanja dengan checkout WhatsApp
+- Dark mode otomatis
+- Desain responsif & aksesibel
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+**Tertarik menggunakan template ini untuk bisnis UMKM Anda?**
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Website ini akan saya publikasikan dan kembangkan lebih lanjut jika ada pihak UMKM yang berminat. Silakan hubungi saya untuk diskusi lebih lanjut mengenai kebutuhan bisnis Anda.
 
-## Learn More
+**Kontak:** [email/LinkedIn/Instagram Anda]
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2026 Ruang Linen — Proyek portofolio & studi kasus UI/UX
