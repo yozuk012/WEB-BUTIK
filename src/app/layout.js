@@ -4,6 +4,9 @@ import Header from '@/components/layout/Header';
 export const metadata = {
   title: 'Ruang Linen — Katalog Butik Fashion UMKM',
   description: 'Katalog butik fashion UMKM Ruang Linen. Periksa bahan, ukuran, stok, lalu pesan via WhatsApp.',
+};
+
+export const viewport = {
   themeColor: '#F5F3EF',
 };
 
