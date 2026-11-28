@@ -1,0 +1,46 @@
+projects-2
+├── public
+├── src
+│   ├── app
+│   │   ├── cart
+│   │   │   └── page.js
+│   │   ├── products
+│   │   │   └── [id]
+│   │   │       └── page.js
+│   │   ├── globals.css
+│   │   ├── layout.js
+│   │   └── page.js
+│   ├── components
+│   │   ├── layout
+│   │   │   └── Header.jsx
+│   │   ├── section_cart
+│   │   │   ├── CartEmpty.jsx
+│   │   │   ├── CartItemList.jsx
+│   │   │   ├── CartItemRow.jsx
+│   │   │   ├── CartSection.jsx
+│   │   │   └── CartSummary.jsx
+│   │   ├── section_home
+│   │   │   ├── CatalogSection.jsx
+│   │   │   ├── HeroSection.jsx
+│   │   │   └── ProductCard.jsx
+│   │   └── section_products
+│   │       ├── ColorSelector.jsx
+│   │       ├── ProductDetailSection.jsx
+│   │       ├── ProductGallery.jsx
+│   │       ├── ProductInfo.jsx
+│   │       └── SizeSelector.jsx
+│   ├── hooks
+│   └── lib
+│       ├── cartUtils.js
+│       ├── data.js
+│       ├── formatRupiah.js
+│       └── visuals.js
+├── .gitignore
+├── eslint.config.mjs
+├── jsconfig.json
+├── next.config.mjs
+├── package-lock.json
+├── package.json
+├── postcss.config.mjs
+├── README.md
+└── tree.txt
