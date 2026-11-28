@@ -20,7 +20,7 @@
 
 Website ini akan saya publikasikan dan kembangkan lebih lanjut jika ada pihak UMKM yang berminat. Silakan hubungi saya untuk diskusi lebih lanjut mengenai kebutuhan bisnis Anda.
 
-**Kontak:** [email/LinkedIn/Instagram Anda]
+**Kontak:** [yozukakit@gmail.com/instagram/achmad.aldino]
 
 ---
 
